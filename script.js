@@ -1,7 +1,7 @@
 const API_CONFIG = {
-    FINNHUB_API_KEY: 'd25p1l1r01qhge4dmi7gd25p1l1r01qhge4dmi80',
+    FINNHUB_API_KEY: 'your-finnhub-key',
     FINNHUB_BASE_URL: 'https://finnhub.io/api/v1',
-    PROVIDER: 'finnhub' // 'finnhub' or 'mock'
+    PROVIDER: 'mock' // 'finnhub' or 'mock'
 };
 const app = {
     currentPage: window.location.pathname.includes('dashboard.html') ? 'dashboard' : 'homepage',

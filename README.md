@@ -45,11 +45,11 @@ Data settings are at the top of `script.js`:
 const API_CONFIG = {
     FINNHUB_API_KEY: 'your-finnhub-key',
     FINNHUB_BASE_URL: 'https://finnhub.io/api/v1',
-    PROVIDER: 'finnhub' // 'finnhub' or 'mock'
+    PROVIDER: 'mock' // 'finnhub' or 'mock'
 };
 ```
 
-Get a free key from [finnhub.io](https://finnhub.io/register), or set `PROVIDER` to `'mock'` to run with sample data.
+The app starts with sample data, so it runs without a key. For live prices, get a free key from [finnhub.io](https://finnhub.io/register), add it above and set `PROVIDER` to `'finnhub'`.
 
 ## Tech Stack
 
